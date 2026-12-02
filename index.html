@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nishanth C | Aspiring Full-Stack Developer &amp; AI Enthusiast</title>
+    <meta
+      name="description"
+      content="Personal developer portfolio of Nishanth C — B.E. Computer Science and Engineering student at Sri Shakthi Institute of Engineering and Technology, passionate about Full-Stack Development, Artificial Intelligence, and Generative AI."
+    />
+    <meta
+      name="keywords"
+      content="Nishanth C, Full Stack Developer, AI Enthusiast, Generative AI, Computer Science Engineering, Sri Shakthi Institute of Engineering and Technology, Python, Flask, Portfolio"
+    />
+    <meta name="author" content="Nishanth C" />
+    <meta name="theme-color" content="#030712" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nishanth C | Full-Stack Developer &amp; AI Enthusiast" />
+    <meta
+      property="og:description"
+      content="Turning Ideas into Innovative Digital Solutions. Explore projects, technical skills, education, and experience of Nishanth C."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Nishanth C | Full-Stack Developer &amp; AI Enthusiast" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Nishanth C — Aspiring Full-Stack Developer &amp; AI/Generative AI Enthusiast."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      window.addEventListener('load', function () {
+        var l = document.createElement('link');
+        l.rel = 'stylesheet';
+        l.href =
+          'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap';
+        document.head.appendChild(l);
+      });
+    </script>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('nc-portfolio-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          var root = document.documentElement;
+          root.classList.remove('dark', 'light');
+          root.classList.add(theme);
+          root.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased selection:bg-indigo-500/30 selection:text-indigo-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
